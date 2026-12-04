@@ -1,23 +1,9 @@
 {
   "showPlaceholders": true,
-  "name": "",
-  "logo": "",
-  "nav": { "home": "მთავარი გვერდი", "submissions": "მოსწავლეთა ნამუშევრები", "about": "ჩვენს შესახებ" },
-  "hero": { "title": "", "subtitle": "", "cta": "" },
-  "intro": {
-    "title": "",
-    "p": ["", "", ""],
-    "values": [
-      { "title": "", "text": "" },
-      { "title": "", "text": "" },
-      { "title": "", "text": "" },
-      { "title": "", "text": "" }
-    ]
-  },
-  "about": { "title": "", "image": "", "p": ["", "", ""] },
-  "cta": { "title": "", "text": "" },
-  "submissions": { "title": "", "subtitle": "", "noResults": "" },
-  "types": { "research": "", "essay": "", "presentation": "", "poster": "", "info": "" },
-  "ui": { "searchPlaceholder": "", "all": "", "open": "", "back": "", "menu": "", "notFound": "" },
-  "footer": { "about": "", "contactTitle": "", "contact": ["", "", ""], "bottom": "" }
+  "name": "საბუნებისმეტყველო საიტი",
+  "nav": {
+    "home": "მთავარი გვერდი",
+    "submissions": "მოსწავლეთა ნამუშევრები",
+    "about": "ჩვენს შესახებ"
+  }
 }
