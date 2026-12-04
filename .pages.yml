@@ -1,0 +1,156 @@
+content:
+  - name: site
+    label: Site text
+    type: file
+    path: data/site.json
+    fields:
+      - name: showPlaceholders
+        type: boolean
+      - name: name
+        type: string
+      - name: logo
+        type: image
+      - name: nav
+        type: object
+        fields:
+          - name: home
+            type: string
+          - name: submissions
+            type: string
+          - name: about
+            type: string
+      - name: hero
+        type: object
+        fields:
+          - name: title
+            type: string
+          - name: subtitle
+            type: string
+          - name: cta
+            type: string
+      - name: intro
+        type: object
+        fields:
+          - name: title
+            type: string
+          - name: p
+            type: string
+            list: true
+          - name: values
+            type: object
+            list: true
+            fields:
+              - name: title
+                type: string
+              - name: text
+                type: string
+      - name: about
+        type: object
+        fields:
+          - name: title
+            type: string
+          - name: image
+            type: image
+          - name: p
+            type: string
+            list: true
+      - name: cta
+        type: object
+        fields:
+          - name: title
+            type: string
+          - name: text
+            type: string
+      - name: submissions
+        type: object
+        fields:
+          - name: title
+            type: string
+          - name: subtitle
+            type: string
+          - name: noResults
+            type: string
+      - name: types
+        type: object
+        fields:
+          - name: research
+            type: string
+          - name: essay
+            type: string
+          - name: presentation
+            type: string
+          - name: poster
+            type: string
+          - name: info
+            type: string
+      - name: ui
+        type: object
+        fields:
+          - name: searchPlaceholder
+            type: string
+          - name: all
+            type: string
+          - name: open
+            type: string
+          - name: back
+            type: string
+          - name: menu
+            type: string
+          - name: notFound
+            type: string
+      - name: footer
+        type: object
+        fields:
+          - name: about
+            type: string
+          - name: contactTitle
+            type: string
+          - name: contact
+            type: string
+            list: true
+          - name: bottom
+            type: string
+  - name: submissions
+    label: Student works
+    type: file
+    path: data/submissions.json
+    list: true
+    fields:
+      - name: id
+        type: string
+      - name: type
+        type: select
+        options:
+          values:
+            - research
+            - essay
+            - presentation
+            - poster
+            - info
+      - name: title
+        type: string
+      - name: student
+        type: string
+      - name: class
+        type: string
+      - name: date
+        type: date
+      - name: cover
+        type: image
+      - name: summary
+        type: text
+      - name: tags
+        type: string
+        list: true
+      - name: content
+        type: rich-text
+      - name: embed
+        type: string
+      - name: files
+        type: object
+        list: true
+        fields:
+          - name: label
+            type: string
+          - name: url
+            type: file
